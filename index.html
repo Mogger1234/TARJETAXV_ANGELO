@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160d2d">
+  <title>Mis XV años | Estefanía</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="invitation">
+    <div class="top-line"></div>
+    <div class="eyebrow"><span>✦</span> UNA NOCHE MÁGICA <span>✦</span></div>
+    <div class="monogram">E</div>
+    <p class="intro">Con la alegría de mi corazón y rodeada del cariño de mi familia</p>
+    <p class="invite-line">Tengo el honor de invitarte a celebrar</p>
+    <h1>Mis <em>XV</em> años</h1>
+    <div class="name">Estefanía Valentina</div>
+    <div class="ornament"><span></span> ❦ <span></span></div>
+    <p class="message">Una noche para soñar, bailar y crear recuerdos que vivirán para siempre. Tu presencia hará este momento aún más especial.</p>
+    <section class="event-details">
+      <div class="detail"><span class="detail-label">SÁBADO</span><strong>20</strong><span class="detail-foot">FEBRERO · 2027</span></div>
+      <div class="detail middle"><span class="detail-label">A PARTIR DE</span><strong>7:00</strong><span class="detail-foot">DE LA NOCHE</span></div>
+      <div class="detail"><span class="detail-label">LUGAR</span><strong class="venue">Palacio<br>de Cristal</strong><span class="detail-foot">PUERTO MALDONADO</span></div>
+    </section>
+    <div class="address">Av. Los Cedros 245 · Salón de Eventos</div>
+    <div class="countdown-wrap">
+      <p class="countdown-title">LA CUENTA REGRESIVA COMIENZA</p>
+      <div class="countdown" id="countdown">
+        <div><strong id="days">00</strong><span>DÍAS</span></div>
+        <i>:</i><div><strong id="hours">00</strong><span>HORAS</span></div>
+        <i>:</i><div><strong id="minutes">00</strong><span>MIN</span></div>
+        <i>:</i><div><strong id="seconds">00</strong><span>SEG</span></div>
+      </div>
+    </div>
+    <button class="rsvp" id="rsvpBtn">CONFIRMAR ASISTENCIA <span>↗</span></button>
+    <p class="closing">¡Será una noche inolvidable!</p>
+    <div class="bottom-flourish">✧ &nbsp; ✦ &nbsp; ✧</div>
+    <div class="corner corner-tl"></div><div class="corner corner-tr"></div>
+    <div class="corner corner-bl"></div><div class="corner corner-br"></div>
+  </main>
+  <div class="modal" id="rsvpModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="close" id="closeModal" aria-label="Cerrar">×</button>
+      <div class="modal-star">✦</div>
+      <h2>¡Qué alegría!</h2>
+      <p>Tu presencia hará que esta noche sea todavía más especial.</p>
+      <label for="guestName">Tu nombre</label>
+      <input id="guestName" type="text" placeholder="Escribe tu nombre">
+      <button class="send" id="sendRsvp">ENVIAR CONFIRMACIÓN</button>
+      <small>La confirmación se preparará para enviar por WhatsApp.</small>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
